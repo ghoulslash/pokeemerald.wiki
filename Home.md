@@ -1,33 +1,34 @@
 Welcome to ghoulslash' pokeemerald fork wiki!
 
 ## Features:
-- **ability_tutor**
-- **auto_run**
-- **b_mugshot**
-- **bag_sort**
-- **battle_engine**
-- **casino-mart**
-- **character_customization**
-- **costume_menu**
-- **custom-givemon**
-- **dexnav**
-- **dynamic-overworld-palettes**
-- **follow-me**
-- **free_saveblock**
-- **item_desc_header**
-- **map_preview**
-- **mart-badges**
-- **new_movement_actions**
-- **omnidirectional_jump**
-- **overworld_expansion**
-- **plural-giveitem**
-- **pokemon_expansion**
-- **quest-menu**
-- **register-LR**
-- **rival**
-- **rm_mon_data_encryption**
-- **rock-climb**
-- **sideways_stairs**
-- **snow_fix**
-- **stair_warps**
-- **strvars**
+- **ability_tutor**: teach a pokemon any ability
+- **auto_run**: L button toggles an auto run feature, allowing the player to run without holding B
+- **b_mugshot**: custom battle transition mugshots like the elite four have
+- **bag_sort**: sort items in your bag
+- **battle_engine**: [clone of dizzyegg's battle engine](https://github.com/DizzyEggg/pokeemerald/tree/battle_engine_v2)
+- **casino-mart**: buy items with coins instead of money
+- **character_customization**: WIP. variable player outfits
+- **costume_menu**: [clone of slawter's branch](https://github.com/Slawter666/pokeemerald/tree/costume)
+- **custom-givemon**: give a fully custom pokemon. script command
+- **dexnav**: WIP. simplified dexnav system
+- **dynamic-overworld-palettes**: [clone of slawter's branch](https://github.com/Slawter666/pokeemerald/tree/dynamic-overworld-palettes)
+- **follow-me**: NPCs can follow you
+- **free_saveblock**: free up some saveblock space
+- **item_desc_header**: display item descriptions when you obtain an item for the first time
+- **item_expansion**: [clone of dizzyegg's branch](https://github.com/DizzyEggg/pokeemerald/tree/item_expansion)
+- **map_preview**: FRLG's map preview system ported to emerald
+- **mart-badges**: pokemart items based on badge count
+- **new_movement_actions**: add a few new movement actions for scripts
+- **omnidirectional_jump**: jump in any direction across a tile
+- **overworld_expansion**: increase the number of overworld from up to 255 to 65535
+- **plural-giveitem**: proper string display for player receiving more than 1 item
+- **pokemon_expansion**: [clone of dizzyegg's branch](https://github.com/DizzyEggg/pokeemerald/tree/pokemon_expansion)
+- **quest-menu**: add a simple quest tracking system
+- **register-LR**: L and R can now register items like select
+- **rival**: add a rival to emerald. nicknaming and trainer name buffering
+- **rm_mon_data_encryption**: remove pokemon data encryption nonsense.
+- **rock-climb**: add rock climb field move
+- **sideways_stairs**: move diagonally up and down stairs for a better sense of elevation.
+- **snow_fix**: fix the snow weather
+- **stair_warps**: sideways stair warps ported from FRLG
+- **strvars**: add more scripting string vars.
