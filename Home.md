@@ -1,0 +1,33 @@
+Welcome to ghoulslash' pokeemerald fork wiki!
+
+## Features:
+- **ability_tutor**
+- **auto_run**
+- **b_mugshot**
+- **bag_sort**
+- **battle_engine**
+- **casino-mart**
+- **character_customization**
+- **costume_menu**
+- **custom-givemon**
+- **dexnav**
+- **dynamic-overworld-palettes**
+- **follow-me**
+- **free_saveblock**
+- **item_desc_header**
+- **map_preview**
+- **mart-badges**
+- **new_movement_actions**
+- **omnidirectional_jump**
+- **overworld_expansion**
+- **plural-giveitem**
+- **pokemon_expansion**
+- **quest-menu**
+- **register-LR**
+- **rival**
+- **rm_mon_data_encryption**
+- **rock-climb**
+- **sideways_stairs**
+- **snow_fix**
+- **stair_warps**
+- **strvars**
