@@ -3,7 +3,7 @@ Welcome to ghoulslash' pokeemerald fork wiki!
 ## Features:
 - **ability_tutor**: teach a pokemon any ability
 - **auto_run**: L button toggles an auto run feature, allowing the player to run without holding B
-- **b_mugshot**: custom battle transition mugshots like the elite four have
+- **[b_mugshot](https://github.com/pret/pokeemerald/wiki/Custom-Battle-Mugshots)**: custom battle transition mugshots like the elite four have
 - **bag_sort**: sort items in your bag
 - **battle_engine**: [clone of dizzyegg's battle engine](https://github.com/DizzyEggg/pokeemerald/tree/battle_engine_v2)
 - **casino-mart**: buy items with coins instead of money
@@ -17,7 +17,7 @@ Welcome to ghoulslash' pokeemerald fork wiki!
 - **item_desc_header**: display item descriptions when you obtain an item for the first time
 - **item_expansion**: [clone of dizzyegg's branch](https://github.com/DizzyEggg/pokeemerald/tree/item_expansion)
 - **map_preview**: FRLG's map preview system ported to emerald
-- **mart-badges**: pokemart items based on badge count
+- **[mart-badges](https://github.com/pret/pokeemerald/wiki/Shop-Items-By-Badge-Count)**: pokemart items based on badge count
 - **new_movement_actions**: add a few new movement actions for scripts
 - **omnidirectional_jump**: jump in any direction across a tile
 - **overworld_expansion**: increase the number of overworld from up to 255 to 65535
@@ -29,6 +29,8 @@ Welcome to ghoulslash' pokeemerald fork wiki!
 - **rm_mon_data_encryption**: remove pokemon data encryption nonsense.
 - **rock-climb**: add rock climb field move
 - **sideways_stairs**: move diagonally up and down stairs for a better sense of elevation.
-- **snow_fix**: fix the snow weather
-- **stair_warps**: sideways stair warps ported from FRLG
+- **[snow_fix](https://github.com/pret/pokeemerald/wiki/Fix-Snow-Weather)**: fix the snow weather
+- **[stair_warps](https://github.com/pret/pokeemerald/wiki/Stair-Warps)**: sideways stair warps ported from FRLG
 - **strvars**: add more scripting string vars.
+- **trainer-items**: trainers can have up to 255 of up to 4 unique items
+- **[trainer_see_scripts](https://github.com/pret/pokeemerald/wiki/Trainer-Scripts)**: trainers `see` you but run a generic script instead of battling
