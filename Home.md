@@ -10,7 +10,7 @@ Welcome to ghoulslash's pokeemerald fork's wiki!
 - **[custom-givemon](https://www.pokecommunity.com/showthread.php?p=10203404#post10203404)**: give a fully custom pokemon. script command
 - **dexnav**: WIP. simplified dexnav system
 - **[disable catching and bag use in battle](https://www.pokecommunity.com/showthread.php?p=10184292#post10184292)**: prevent player catching and/or using the bag in battle
-- **dynamic-overworld-palettes**: [clone of slawter's branch](https://github.com/Slawter666/pokeemerald/tree/dynamic-overworld-palettes)
+- **[dynamic-overworld-palettes](https://github.com/ghoulslash/pokeemerald/tree/dynamic-overworld-palettes)**: [clone of slawter's branch](https://github.com/Slawter666/pokeemerald/tree/dynamic-overworld-palettes)
 - **[dynamic trading names](https://www.pokecommunity.com/showthread.php?p=10211769#post10211769)**: trading scene strings from mon data instead of in-game array
 - **[fast surfing](https://www.pokecommunity.com/showthread.php?p=10137446#post10137446)**: surf faster when holding B button
 - **[fix surf dismount ground effects](https://www.pokecommunity.com/showthread.php?p=10184839#post10184839)**: apply ground effects when hopping off surf blob
@@ -21,9 +21,8 @@ Welcome to ghoulslash's pokeemerald fork's wiki!
 - **[mart-badges](https://github.com/pret/pokeemerald/wiki/Shop-Items-By-Badge-Count)**: pokemart items based on badge count. [Pokecommunity Post](https://www.pokecommunity.com/showthread.php?p=10172995#post10172995)
 - **[new_movement_actions](https://www.pokecommunity.com/showthread.php?p=10160785#post10160785)**: add a few new movement actions for scripts
 - **[omnidirectional_jump](https://www.pokecommunity.com/showthread.php?p=10212519#post10212519)**: jump in any direction across a tile
-- **overworld_expansion**: increase the number of overworld from up to 255 to 65535
+- **[overworld_expansion](https://github.com/ghoulslash/pokeemerald/tree/overworld-expansion)**: increase the number of overworld from up to 255 to 65535
 - **[plural-giveitem](https://www.pokecommunity.com/showthread.php?p=10177314#post10177314)**: proper string display for player receiving more than 1 item
-- **pokemon_expansion**: [clone of dizzyegg's branch](https://github.com/DizzyEggg/pokeemerald/tree/pokemon_expansion)
 - **[pokecenters disregard eggs](https://github.com/pret/pokeemerald/wiki/Pokecenters-Disregard-Eggs)**: healing animation won't include eggs
 - **[quest-menu](https://www.pokecommunity.com/showthread.php?t=434462)**: add a simple quest tracking system
 - **[real time movement type change](ghoulslash)**: change NPC movement type mid-script
@@ -35,7 +34,7 @@ Welcome to ghoulslash's pokeemerald fork's wiki!
 - **[sideways_stairs](https://www.pokecommunity.com/showthread.php?t=435887)**: move diagonally up and down stairs for a better sense of elevation.
 - **[snow_fix](https://github.com/pret/pokeemerald/wiki/Fix-Snow-Weather)**: fix the snow weather
 - **[stair_warps](https://github.com/pret/pokeemerald/wiki/Stair-Warps)**: sideways stair warps ported from FRLG
-- **strvars**: add more scripting string vars.
+- **[strvars](https://github.com/ghoulslash/pokeemerald/tree/strvars)**: add more scripting string vars.
 - **[toggle trainer sight](https://www.pokecommunity.com/showthread.php?p=10176810#post10176810)**: trainers won't see/approach you for battle.
 - **[trainer-items](https://www.pokecommunity.com/showthread.php?p=10131863#post10131863)**: trainers can have up to 255 of up to 4 unique items
 - **[trainer_see_scripts](https://github.com/pret/pokeemerald/wiki/Trainer-Scripts)**: trainers `see` you but run a generic script instead of battling. [Pokecommunity Post](https://www.pokecommunity.com/showthread.php?p=10178130#post10178130)
