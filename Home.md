@@ -35,6 +35,8 @@ Welcome to ghoulslash's pokeemerald fork's wiki!
 ***
 
 - **dexnav**: WIP. simplified dexnav system
+
+<a href="https://imgur.com/ZElR9KJ"><img src="https://i.imgur.com/ZElR9KJ.gif" title="source: imgur.com" /></a>
 ***
 
 - **[disable catching and bag use in battle](https://www.pokecommunity.com/showthread.php?p=10184292#post10184292)**: prevent player catching and/or using the bag in battle
@@ -49,6 +51,8 @@ Welcome to ghoulslash's pokeemerald fork's wiki!
 ***
 
 - **[fast surfing](https://www.pokecommunity.com/showthread.php?p=10137446#post10137446)**: surf faster when holding B button
+
+<a href="https://imgur.com/2N98kM4"><img src="https://i.imgur.com/2N98kM4.gif" title="source: imgur.com" /></a>
 ***
 
 - **[fix surf dismount ground effects](https://www.pokecommunity.com/showthread.php?p=10184839#post10184839)**: apply ground effects when hopping off surf blob
