@@ -1,4 +1,4 @@
-Welcome to ghoulslash' pokeemerald fork wiki!
+Welcome to ghoulslash's pokeemerald fork's wiki!
 
 ## Features:
 - **[ability_tutor](https://www.pokecommunity.com/showthread.php?p=10196552#post10196552)**: teach a pokemon any ability
