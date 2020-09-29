@@ -113,6 +113,8 @@ Welcome to ghoulslash's pokeemerald fork's wiki!
 ***
 
 - **[register-LR](https://www.pokecommunity.com/showthread.php?p=10134388#post10134388)**: L and R can now register items like select
+
+<a href="https://imgur.com/7RjFKud"><img src="https://i.imgur.com/7RjFKud.gif" title="source: imgur.com" /></a>
 ***
 
 - **[repeated field medicine use](https://www.pokecommunity.com/showthread.php?p=10206290#post10206290)**: Party menu doesn't close after using medicine
