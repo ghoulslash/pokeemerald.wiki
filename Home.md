@@ -1,5 +1,7 @@
 Welcome to ghoulslash's pokeemerald fork's wiki!
 
+FAQs - common questions on applying these features.
+
 ## Features:
 - **[ability_tutor](https://www.pokecommunity.com/showthread.php?p=10196552#post10196552)**: teach a pokemon any ability
 
