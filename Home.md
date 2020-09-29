@@ -1,36 +1,41 @@
 Welcome to ghoulslash' pokeemerald fork wiki!
 
 ## Features:
-- **ability_tutor**: teach a pokemon any ability
-- **auto_run**: L button toggles an auto run feature, allowing the player to run without holding B
-- **[b_mugshot](https://github.com/pret/pokeemerald/wiki/Custom-Battle-Mugshots)**: custom battle transition mugshots like the elite four have
-- **bag_sort**: sort items in your bag
-- **battle_engine**: [clone of dizzyegg's battle engine](https://github.com/DizzyEggg/pokeemerald/tree/battle_engine_v2)
-- **casino-mart**: buy items with coins instead of money
+- **[ability_tutor](https://www.pokecommunity.com/showthread.php?p=10196552#post10196552)**: teach a pokemon any ability
+- **[auto_run](https://www.pokecommunity.com/showthread.php?p=10161076#post10161076)**: L button toggles an auto run feature, allowing the player to run without holding B
+- **[b_mugshot](https://github.com/pret/pokeemerald/wiki/Custom-Battle-Mugshots)**: custom battle transition mugshots like the elite four have. [Pokecommunity Post](https://www.pokecommunity.com/showthread.php?p=10212533#post10212533)
+- **[bag_sort](https://www.pokecommunity.com/showthread.php?p=10167488#post10167488)**: sort items in your bag
+- **[casino-mart](https://www.pokecommunity.com/showthread.php?p=10196356#post10196356)**: buy items with coins instead of money
 - **character_customization**: WIP. variable player outfits
-- **costume_menu**: [clone of slawter's branch](https://github.com/Slawter666/pokeemerald/tree/costume)
-- **custom-givemon**: give a fully custom pokemon. script command
+- **[custom-givemon](https://www.pokecommunity.com/showthread.php?p=10203404#post10203404)**: give a fully custom pokemon. script command
 - **dexnav**: WIP. simplified dexnav system
+- **[disable catching and bag use in battle](https://www.pokecommunity.com/showthread.php?p=10184292#post10184292)**: prevent player catching and/or using the bag in battle
 - **dynamic-overworld-palettes**: [clone of slawter's branch](https://github.com/Slawter666/pokeemerald/tree/dynamic-overworld-palettes)
-- **follow-me**: NPCs can follow you
-- **free_saveblock**: free up some saveblock space
-- **item_desc_header**: display item descriptions when you obtain an item for the first time
-- **item_expansion**: [clone of dizzyegg's branch](https://github.com/DizzyEggg/pokeemerald/tree/item_expansion)
-- **map_preview**: FRLG's map preview system ported to emerald
-- **[mart-badges](https://github.com/pret/pokeemerald/wiki/Shop-Items-By-Badge-Count)**: pokemart items based on badge count
-- **new_movement_actions**: add a few new movement actions for scripts
-- **omnidirectional_jump**: jump in any direction across a tile
+- **[dynamic trading names](https://www.pokecommunity.com/showthread.php?p=10211769#post10211769)**: trading scene strings from mon data instead of in-game array
+- **[fast surfing](https://www.pokecommunity.com/showthread.php?p=10137446#post10137446)**: surf faster when holding B button
+- **[fix surf dismount ground effects](https://www.pokecommunity.com/showthread.php?p=10184839#post10184839)**: apply ground effects when hopping off surf blob
+- **[follow-me](https://www.pokecommunity.com/showthread.php?t=432529)**: NPCs can follow you
+- **[free_saveblock](https://www.pokecommunity.com/showthread.php?p=10168472#post10168472)**: free up some saveblock space
+- **[item_desc_header](https://www.pokecommunity.com/showthread.php?p=10126502#post10126502)**: display item descriptions when you obtain an item for the first time
+- **[map_preview](https://www.pokecommunity.com/showthread.php?p=10165047#post10165047)**: FRLG's map preview system ported to emerald
+- **[mart-badges](https://github.com/pret/pokeemerald/wiki/Shop-Items-By-Badge-Count)**: pokemart items based on badge count. [Pokecommunity Post](https://www.pokecommunity.com/showthread.php?p=10172995#post10172995)
+- **[new_movement_actions](https://www.pokecommunity.com/showthread.php?p=10160785#post10160785)**: add a few new movement actions for scripts
+- **[omnidirectional_jump](https://www.pokecommunity.com/showthread.php?p=10212519#post10212519)**: jump in any direction across a tile
 - **overworld_expansion**: increase the number of overworld from up to 255 to 65535
-- **plural-giveitem**: proper string display for player receiving more than 1 item
+- **[plural-giveitem](https://www.pokecommunity.com/showthread.php?p=10177314#post10177314)**: proper string display for player receiving more than 1 item
 - **pokemon_expansion**: [clone of dizzyegg's branch](https://github.com/DizzyEggg/pokeemerald/tree/pokemon_expansion)
-- **quest-menu**: add a simple quest tracking system
-- **register-LR**: L and R can now register items like select
-- **rival**: add a rival to emerald. nicknaming and trainer name buffering
-- **rm_mon_data_encryption**: remove pokemon data encryption nonsense.
-- **rock-climb**: add rock climb field move
-- **sideways_stairs**: move diagonally up and down stairs for a better sense of elevation.
+- **[pokecenters disregard eggs](https://github.com/pret/pokeemerald/wiki/Pokecenters-Disregard-Eggs)**: healing animation won't include eggs
+- **[quest-menu](https://www.pokecommunity.com/showthread.php?t=434462)**: add a simple quest tracking system
+- **[real time movement type change](ghoulslash)**: change NPC movement type mid-script
+- **[register-LR](https://www.pokecommunity.com/showthread.php?p=10134388#post10134388)**: L and R can now register items like select
+- **[repeated field medicine use](https://www.pokecommunity.com/showthread.php?p=10206290#post10206290)**: Party menu doesn't close after using medicine
+- **[rival](https://www.pokecommunity.com/showthread.php?p=10211189#post10211189)**: add a rival to emerald. nicknaming and trainer name buffering
+- **[rm_mon_data_encryption](https://www.pokecommunity.com/showthread.php?p=10114674#post10114674)**: remove pokemon data encryption nonsense.
+- **[rock-climb](https://www.pokecommunity.com/showthread.php?p=10202403#post10202403)**: add rock climb field move
+- **[sideways_stairs](https://www.pokecommunity.com/showthread.php?t=435887)**: move diagonally up and down stairs for a better sense of elevation.
 - **[snow_fix](https://github.com/pret/pokeemerald/wiki/Fix-Snow-Weather)**: fix the snow weather
 - **[stair_warps](https://github.com/pret/pokeemerald/wiki/Stair-Warps)**: sideways stair warps ported from FRLG
 - **strvars**: add more scripting string vars.
-- **trainer-items**: trainers can have up to 255 of up to 4 unique items
-- **[trainer_see_scripts](https://github.com/pret/pokeemerald/wiki/Trainer-Scripts)**: trainers `see` you but run a generic script instead of battling
+- **[toggle trainer sight](https://www.pokecommunity.com/showthread.php?p=10176810#post10176810)**: trainers won't see/approach you for battle.
+- **[trainer-items](https://www.pokecommunity.com/showthread.php?p=10131863#post10131863)**: trainers can have up to 255 of up to 4 unique items
+- **[trainer_see_scripts](https://github.com/pret/pokeemerald/wiki/Trainer-Scripts)**: trainers `see` you but run a generic script instead of battling. [Pokecommunity Post](https://www.pokecommunity.com/showthread.php?p=10178130#post10178130)
