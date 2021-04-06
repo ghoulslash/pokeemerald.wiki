@@ -81,11 +81,7 @@ Welcome to ghoulslash's pokeemerald fork's wiki!
 ***
 
 - **[mart-badges](https://github.com/pret/pokeemerald/wiki/Shop-Items-By-Badge-Count)**: pokemart items based on badge count. [Pokecommunity Post](https://www.pokecommunity.com/showthread.php?p=10172995#post10172995)
-***
 
-- **[new_movement_actions](https://www.pokecommunity.com/showthread.php?p=10160785#post10160785)**: add a few new movement actions for scripts
-
-<a href="https://imgur.com/CmKBWsb"><img src="https://i.imgur.com/CmKBWsb.gif" title="source: imgur.com" /></a> <a href="https://imgur.com/mzyHjIO"><img src="https://i.imgur.com/mzyHjIO.gif" title="source: imgur.com" /></a>
 ***
 
 - **[omnidirectional_jump](https://www.pokecommunity.com/showthread.php?p=10212519#post10212519)**: jump in any direction across a tile
