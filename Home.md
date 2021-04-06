@@ -27,7 +27,6 @@ Welcome to ghoulslash's pokeemerald fork's wiki!
 - **[casino-mart](https://www.pokecommunity.com/showthread.php?p=10196356#post10196356)**: buy items with coins instead of money
 
 <a href="https://imgur.com/y4Atxsu"><img src="https://i.imgur.com/y4Atxsu.gif" title="source: imgur.com" /></a>
-***
 
 ***
 - **[custom-givemon](https://www.pokecommunity.com/showthread.php?p=10203404#post10203404)**: give a fully custom pokemon. script command
@@ -35,7 +34,7 @@ Welcome to ghoulslash's pokeemerald fork's wiki!
 <a href="https://imgur.com/EWeAukI"><img src="https://i.imgur.com/EWeAukI.gif" title="source: imgur.com" /></a>
 ***
 
-- **[dexnav]((https://www.pokecommunity.com/showthread.php?t=440571))**: simplified dexnav system with hidden Pokemon.
+- **[dexnav](https://www.pokecommunity.com/showthread.php?t=440571)**: simplified [dexnav](https://m.bulbapedia.bulbagarden.net/wiki/DexNav#) system with hidden Pokemon.
 
 <a href="https://imgur.com/rLwf7fs"><img src="https://imgur.com/rLwf7fs.gif" title="source: imgur.com" /></a> <a href="https://imgur.com/0o2ngo5"><img src="https://imgur.com/0o2ngo5.gif" title="source: imgur.com" /></a>
 ***
