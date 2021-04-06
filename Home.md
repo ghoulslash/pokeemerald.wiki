@@ -36,9 +36,9 @@ Welcome to ghoulslash's pokeemerald fork's wiki!
 <a href="https://imgur.com/EWeAukI"><img src="https://i.imgur.com/EWeAukI.gif" title="source: imgur.com" /></a>
 ***
 
-- **dexnav**: WIP. simplified dexnav system
+- **dexnav**: simplified dexnav system with hidden Pokemon. [Pokecommunity Post](https://www.pokecommunity.com/showthread.php?t=440571)
 
-<a href="https://imgur.com/ZElR9KJ"><img src="https://i.imgur.com/ZElR9KJ.gif" title="source: imgur.com" /></a>
+<a href="https://imgur.com/rLwf7fs"><img src="https://imgur.com/rLwf7fs.gif" title="source: imgur.com" /></a> <a href="https://imgur.com/0o2ngo5"><img src="https://imgur.com/0o2ngo5.gif" title="source: imgur.com" /></a>
 ***
 
 - **[disable catching and bag use in battle](https://www.pokecommunity.com/showthread.php?p=10184292#post10184292)**: prevent player catching and/or using the bag in battle
