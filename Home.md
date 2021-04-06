@@ -84,7 +84,7 @@ Welcome to ghoulslash's pokeemerald fork's wiki!
 
 ***
 
-- **[omnidirectional_jump](https://www.pokecommunity.com/showthread.php?p=10212519#post10212519)**: jump in any direction across a tile
+- **[omnidirectional_jump](https://github.com/pret/pokeemerald/wiki/Omnidirectional-Jump)**: jump in any direction across a tile
 
 <a href="https://imgur.com/fT9c6ZV"><img src="https://i.imgur.com/fT9c6ZV.gif" title="source: imgur.com" /></a>
 ***
