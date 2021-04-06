@@ -29,14 +29,13 @@ Welcome to ghoulslash's pokeemerald fork's wiki!
 <a href="https://imgur.com/y4Atxsu"><img src="https://i.imgur.com/y4Atxsu.gif" title="source: imgur.com" /></a>
 ***
 
-- **character_customization**: WIP. variable player outfits
 ***
 - **[custom-givemon](https://www.pokecommunity.com/showthread.php?p=10203404#post10203404)**: give a fully custom pokemon. script command
 
 <a href="https://imgur.com/EWeAukI"><img src="https://i.imgur.com/EWeAukI.gif" title="source: imgur.com" /></a>
 ***
 
-- **dexnav**: simplified dexnav system with hidden Pokemon. [Pokecommunity Post](https://www.pokecommunity.com/showthread.php?t=440571)
+- **[dexnav]((https://www.pokecommunity.com/showthread.php?t=440571))**: simplified dexnav system with hidden Pokemon.
 
 <a href="https://imgur.com/rLwf7fs"><img src="https://imgur.com/rLwf7fs.gif" title="source: imgur.com" /></a> <a href="https://imgur.com/0o2ngo5"><img src="https://imgur.com/0o2ngo5.gif" title="source: imgur.com" /></a>
 ***
