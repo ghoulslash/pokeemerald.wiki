@@ -67,7 +67,7 @@ Welcome to ghoulslash's pokeemerald fork's wiki!
 <a href="https://imgur.com/TiFG6Zb"><img src="https://i.imgur.com/TiFG6Zb.gif" title="source: imgur.com" /></a> <a href="https://imgur.com/USZcFgh"><img src="https://i.imgur.com/USZcFgh.gif" title="source: imgur.com" /></a> <a href="https://imgur.com/jRnha2N"><img src="https://i.imgur.com/jRnha2N.gif" title="source: imgur.com" /></a> 
 ***
 
-- **[free_saveblock](https://www.pokecommunity.com/showthread.php?p=10168472#post10168472)**: free up some saveblock space
+- **[saveblock](https://www.pokecommunity.com/showthread.php?p=10168472#post10168472)**: free up some saveblock space
 ***
 
 - **[item_desc_header](https://www.pokecommunity.com/showthread.php?p=10126502#post10126502)**: display item descriptions when you obtain an item for the first time
