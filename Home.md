@@ -274,4 +274,10 @@ Welcome to ghoulslash's pokeemerald fork's wiki!
 
 <a href="https://imgur.com/JJ81c6i"><img src="https://i.imgur.com/JJ81c6i.gif" title="source: imgur.com" /></a>
 
+********************
 
+- **[ui_shell](https://github.com/ghoulslash/pokeemerald/tree/ui_shell)**:
+    - Loads a user interface to help users create their own menus
+    - The base UI does nothing but open and close, but is commented for easy support
+
+<a href="https://imgur.com/M8eAmkz"><img src="https://i.imgur.com/M8eAmkz.gif" title="source: imgur.com" /></a>
