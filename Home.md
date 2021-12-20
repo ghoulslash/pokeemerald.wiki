@@ -2,7 +2,20 @@ Welcome to ghoulslash's pokeemerald fork's wiki!
 
 [FAQs](https://github.com/ghoulslash/pokeemerald/wiki/faq) - common questions on applying these features.
 
-## Features:
+## Ghoul Expansion Project
+
+The branch `ghoul_expansion` contains several popular branches from the list below for decomp hackers starting out. the list includes:
+- auto_run
+- bag_sort
+- custom_givemon
+- dexnav
+- follow_me
+- overworld-expansion
+- quest_menu
+- saveblock
+- sideways_stairs
+
+## Individual Features:
 - **[ability_setter](https://github.com/ghoulslash/pokeemerald/tree/ability-setter)**
     - species *unlock* abilities as a function of level.
     - expands number of possible abilities per pokemon to 7.
