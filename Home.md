@@ -11,6 +11,7 @@ The branch `ghoul_expansion` contains several popular branches from the list bel
 - dexnav
 - follow_me
 - overworld-expansion
+- rock-climb
 - quest_menu
 - saveblock
 - sideways_stairs
